@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://b5wqbrbk1kl3v"]
+
+[ext_resource type="Script" uid="uid://cmsiclftwq3l4" path="res://GripperLinkage.cs" id="1_h3kle"]
+[ext_resource type="PackedScene" uid="uid://mvhcllufo0sc" path="res://Assem_J5.glb" id="1_vblkv"]
+[ext_resource type="Script" uid="uid://bd64uqkwdsqg7" path="res://RobotLink.cs" id="3_3w3l7"]
+
+[node name="RobotTwin" type="Node3D" unique_id=1700713030]
+script = ExtResource("1_h3kle")
+
+[node name="Default" parent="." unique_id=143044374 instance=ExtResource("1_vblkv")]
+
+[node name="current camera" parent="Default" index="0" unique_id=543387331]
+transform = Transform3D(0.99133015, -0.012677897, 0.13078168, 0.031659033, 0.9890569, -0.1440981, -0.12752366, 0.14698921, 0.98088324, 0.83969367, 0.8744154, 2.7571754)
+size = 0.772487
+
+[node name="J2_pivot" parent="Default/Assem_new_2/Assem_new_2_STEP/J1_frame/J1_pivot/J2_frame" parent_id_path=PackedInt32Array(143044374, 636355655) index="0" unique_id=527028313]
+transform = Transform3D(1, 0, 0, 0, 0.9578225, -0.28736052, 0, 0.28736052, 0.9578225, 0, 0, 0)
+
+[node name="J3_frame" parent="Default/Assem_new_2/Assem_new_2_STEP/J1_frame/J1_pivot/J2_frame/J2_pivot" index="2" unique_id=1753615424]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0032561736, 0.13278706, 0.01208673)
+
+[node name="J5_frame" parent="Default/Assem_new_2/Assem_new_2_STEP/J1_frame/J1_pivot/J2_frame/J2_pivot/J3_frame/J3_pivot/J4_frame/J4_pivot" parent_id_path=PackedInt32Array(143044374, 2008891006) index="0" unique_id=605727974]
+transform = Transform3D(0.999984, -1.1641532e-10, 0.00565719, 0.0010364079, 0.9830753, -0.18319894, -0.0055614435, 0.18320186, 0.9830596, 0, 0, 0)
+
+[node name="J5_linkA" parent="Default/Assem_new_2/Assem_new_2_STEP/J1_frame/J1_pivot/J2_frame/J2_pivot/J3_frame/J3_pivot/J4_frame/J4_pivot/J5_frame" index="3" unique_id=1452817031]
+transform = Transform3D(1, 1.1920929e-07, 0, -1.1920929e-07, 1, 0, 0, 0, 1, -0.0525, 0.0531, 0)
+
+[node name="J5_linkB" parent="Default/Assem_new_2/Assem_new_2_STEP/J1_frame/J1_pivot/J2_frame/J2_pivot/J3_frame/J3_pivot/J4_frame/J4_pivot/J5_frame" index="4" unique_id=1800596226]
+transform = Transform3D(1, 1.1920929e-07, 0, -1.1920929e-07, 1, 0, 0, 0, 1, -0.0425, 0.0531, 0)
+
+[node name="J5_jaw1" parent="Default/Assem_new_2/Assem_new_2_STEP/J1_frame/J1_pivot/J2_frame/J2_pivot/J3_frame/J3_pivot/J4_frame/J4_pivot/J5_frame" index="5" unique_id=1274068616]
+transform = Transform3D(1, 2.3841858e-07, 0, -2.3841858e-07, 1, 0, 0, 0, 1, -1.4901161e-08, -7.450581e-09, 0)
+
+[node name="J5_jaw2" parent="Default/Assem_new_2/Assem_new_2_STEP/J1_frame/J1_pivot/J2_frame/J2_pivot/J3_frame/J3_pivot/J4_frame/J4_pivot/J5_frame" index="6" unique_id=854905100]
+transform = Transform3D(1, 1.1920929e-07, 0, -1.1920929e-07, 1, 0, 0, 0, 1, -7.450581e-09, -7.450581e-09, 0)
+
+[node name="Link" type="Node" parent="." unique_id=1644771138]
+script = ExtResource("3_3w3l7")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=975000141]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.038622856, -0.38728046, 2.8045561)
+
+[editable path="Default"]
